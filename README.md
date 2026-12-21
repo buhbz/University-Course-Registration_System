@@ -1,6 +1,8 @@
 # University Course Registration System
 
-A React and Express web app for managing student records, registering students for course sections, and recording final grades. The enrollment report shows how many seats are filled in each section.
+A React and Express web app for managing student records, registering students for course sections, and recording final grades built for a final project. The enrollment report shows how many seats are filled in each section.
+
+DEMO: https://www.youtube.com/watch?v=Ew4xTLHyuIA
 
 
 Prerequisites
